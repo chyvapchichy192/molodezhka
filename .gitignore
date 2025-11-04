@@ -12,5 +12,9 @@ Release/
 # Packages
 packages/
 
+# Database (опционально)
+*.accdb
+*.laccdb
+
 # Test results
 TestResults/
