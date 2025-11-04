@@ -1,0 +1,20 @@
+# Visual Studio
+.vs/
+*.user
+*.suo
+
+# Build
+bin/
+obj/
+Debug/
+Release/
+
+# Packages
+packages/
+
+# Database (опционально)
+*.accdb
+*.laccdb
+
+# Test results
+TestResults/
